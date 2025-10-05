@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio Webpage Example</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="shortcut icon" href="ratul.png" type="image/x-icon">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <main>
+    <aside class="sidebar" data-sidebar>
+      <div class="sidebar-info">
+        <!-- Avatar / Profile Picture -->
+        <figure class="avatar-box">
+          <img src="ratul.png" alt="MESBAH UDDIN" width="150">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="MESBAH UDDIN">MESBAH UDDIN <br>BHUIYAN</h1>
+          <p class="title">student</p>
+        </div>
+
+           <button class="info-more-btn" data-sidebar-btn>
+        <span>Show Contacts</span>
+        <ion-icon name="chevron-down"></ion-icon>
+    </button>
+</div>>
+
+      <div class="sidebar-info-more">
+        <div class="separator"></div>
+        <ul class="contacts-list">
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a href="mailto:ratulmesbah@gmail.com" class="contact-link">ratulmesbah@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+              <a href="tel:+01879711424" class="contact-link">01879711424</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+              <time datetime="2004-11-13">November 13, 2004</time>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address>House: 18\b, Road: 5a, Block: C, Bashundhara R/A, Dhaka, Bangladesh</address>
+            </div>
+          </li>
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+          <li class="social-item"><a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon></a></li>
+          <li class="social-item"><a href="#" class="social-link"><ion-icon name="logo-github"></ion-icon></a></li>
+          <li class="social-item"><a href="#" class="social-link"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <div class="main-content">
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li class="navbar-item"><button class="navbar-link active" data-nav-link>About</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>Resume</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>Contact</button></li>
+        </ul>
+      </nav>
+
+      <article class="about active" data-page="about">
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+        <section class="about-text">
+          <p>“I am a CSE student and aspiring software developer with a strong interest in AI and Cybersecurity. I work with Java, C#, SQL, and Web Development to create useful and practical projects. I enjoy learning, solving problems, and turning ideas into real solutions that can make an impact in technology.”</p>
+        </section>
+
+        <section class="service">
+          <h3 class="h3 service-title">What I'm doing</h3>
+          <ul class="service-list">
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="https://i.postimg.cc/4389jZkP/icon-design.png" alt="icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">university project developed in C# using the .NET</h4>
+                <p class="service-item-text">The project focuses on creating a user-friendly management system with features such as user authentication, product management, and role-based access.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="https://i.postimg.cc/ZqgqrqzG/icon-dev.png" alt="icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">project in Java focusing on creating a user-friendly management system.</h4>
+                <p class="service-item-text">The project includes features such as login and sign-up functionality, user authentication, and smooth navigation through the interface. It helped me strengthen my skills in Java programming, GUI design, and applying object-oriented concepts to real-world problems.”</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="https://i.postimg.cc/xjLdzYxZ/icon-app.png" alt="icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title"> Developed desktop calculator</h4>
+                <p class="service-item-text">The project performs basic arithmetic operations with a simple and user-friendly interface. Through this project, I gained practical experience in C# programming, GUI design, and handling user input effectively.”</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="https://i.postimg.cc/0NL8zHpx/icon-photo.png" alt="icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Photography</h4>
+                <p class="service-item-text">I make high-quality photos of any category at a professional level.</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <article class="resume" data-page="resume">
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+            <h3 class="h3">Education</h3>
+          </div>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">BSc in Computer Science and Engineering</h4>
+              <span>2023-</span>
+              <p class="timeline-text">American International University-Bangladesh (AIUB)<br>  B.sc in Computer Science and Engineering (CSE)<br>  Present 5th<br>  CGPA: 3.70</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Higher Secondary Certificate (HSC)</h4>
+              <span>2020-2022 </span>
+              <p class="timeline-text">Govt Laboratory High School and College<br>  Science Group <br>  GPA: 5.00</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Secondary School Certificate (SSC)</h4>
+              <span>2016-2020</span>
+              <p class="timeline-text">Feni Govt Pilot high school<br/>  Science Group | Year: 2020  GPA: 5.00</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+            <h3 class="h3">Academic Project:</h3>
+          </div>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Poltray Pro Management System</h4>
+              <span></span>
+              <p class="timeline-text">📌 Poltray Pro Management System The Poltray Pro Management System is a desktop-based application developed in C# using .NET Framework. It is designed to simplify product management, user management, and sales operations with role-based functionalities for Admins and Sellers. 🚀 Features 🔑 Admin Panel Add, update, and remove Admins and Sellers Add new Products with details (name, price, quantity, etc.) Manage product inventory Sell products directly from the admin panel View and manage all sales records 🛒 Seller Panel Sell products to customers Add and manage customer details Generate sales records Limited access (cannot add new admins or sellers) 👥 User Roles Admin → Full control over the system (user management + product management + sales) Seller → Restricted to sales and customer management 🛠️ Technologies Used C# (Windows Forms Application) .NET Framework SQL Database (for storing users, products, and sales).</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Calculator Project</h4>
+              <span>2013 - 2015</span>
+              <p class="timeline-text">This is a basic calculator application built in C# using .NET Framework (Windows Forms). It performs standard arithmetic operations:<br/>  ➕ Addition<br/> ➖ Subtraction<br/> ✖️ Multiplication<br/> ➗ Division<br/> The project demonstrates GUI design, event handling, and C# fundamentals. Perfect for beginners learning Windows Forms development.</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">IT firm Management System</h4>
+              <span></span>
+              <p class="timeline-text">• Developed a user-friendly interface with Java focusing on smooth login and sign-in functionalities. • Managed the full software development lifecycle, including planning, coding, testing, and documentation. • Emphasized coding standards and scalability throughout the project</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="skill">
+          <h3 class="h3 skills-title">My Skills</h3>
+          <ul class="skills-list content-card">
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">C#</h5>
+                <data value="80">80%</data>
+              </div>
+              <div class="skills-progress-bg">
+                <div class="skills-progress-fill" style="width: 80%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">JAVA</h5>
+                <data value="70">70%</data>
+              </div>
+              <div class="skills-progress-bg">
+                <div class="skills-progress-fill" style="width: 70%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">C++</h5>
+                <data value="50">50%</data>
+              </div>
+              <div class="skills-progress-bg">
+                <div class="skills-progress-fill" style="width: 50%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">WordPress</h5>
+                <data value="50">50%</data>
+              </div>
+              <div class="skills-progress-bg">
+                <div class="skills-progress-fill" style="width: 50%;"></div>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <article class="contact" data-page="contact">
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+        <section class="mapbox" data-mapbox>
+          <figure>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6138.364753958254!2d90.42520272407229!3d23.822385152476464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c711d13bbec7%3A0xc47f7c3e8e2263f2!2sAmerican%20International%20University%20-%20Bangladesh%20(AIUB)!5e0!3m2!1sen!2sbd!4v1759686464042!5m2!1sen!2sbd" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+          <h3 class="h3 form-title">Contact Form</h3>
+          <form action="#" class="form" data-form>
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
+              <input type="email" name="email" class="form-input" placeholder="Email Address" required data-form-input>
+            </div>
+            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+          </form>
+        </section>
+      </article>
+
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
